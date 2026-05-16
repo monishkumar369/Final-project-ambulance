@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emergency Assistance</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <div class="navbar">
+    <a href="#" id="loginBtn">Login</a>
+    <a href="#" id="fineBtn">Fine</a>
+    <a href="#" id="userBtn">View Users</a>
+  </div>
+
+  <!-- Emergency Button -->
+  <div class="emergency-container">
+    <button id="emergencyBtn" class="emergency-btn">Emergency</button>
+  </div>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="text" placeholder="Email" id="emailInput" required>
+        <input type="text" placeholder="Aadhar Number" id="aadharInput" required>
+        <input type="password" placeholder="Password" id="passwordInput" required>
+        <button type="button" onclick="saveLogin()">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Fine Modal -->
+  <div id="fineModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Fine</h2>
+      <form id="fineForm">
+        <input type="text" placeholder="Email" id="fineEmailInput" required>
+        <input type="number" placeholder="Fine Amount" id="fineAmountInput" required>
+        <input type="text" placeholder="Reason" id="fineReasonInput" required>
+        <button type="button" onclick="saveFine()">Save Fine</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Users Display -->
+  <div id="usersContainer"></div>
+
+  <!-- Confirmation Modal -->
+  <div id="confirmationModal" class="modal">
+    <div class="modal-content">
+      <span class="close-confirm">&times;</span>
+      <h2>Confirm Emergency</h2>
+      <p>Are you sure you want to confirm the emergency and send your location to the nearest hospital?</p>
+      <div class="btn-outlay"><a href="map.html" class="confirmBtn">Confirm</a></div>
+      <!-- <a href="map.html" class="confirmBtn">Confirm</a> -->
+
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
